@@ -1,0 +1,7 @@
+models/gemma-3-1b-it
+models/gemma-3-27b-it
+models/gemma-3n-e4b-it
+models/gemma-3n-e2b-it
+models/gemini-flash-latest
+models/gemini-3-flash-preview
+models/gemini-robotics-er-1.5-preview
